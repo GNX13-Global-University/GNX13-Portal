@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 04: নিজের সৃষ্টি ও Open Skills Passport | GNX-13</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f4f8; color: #1e293b; margin: 0; padding: 0; }
+    .topbar { background: #0f172a; color: #ffffff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+    .topbar a { color: #fde047; text-decoration: none; font-weight: 600; }
+    .hero { background: linear-gradient(135deg, #312e81, #4f46e5); color: #ffffff; padding: 30px 20px; text-align: center; }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.55rem; }
+    .hero p { margin: 0 auto; max-width: 680px; font-size: 0.96rem; opacity: 0.95; }
+    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .lesson-card { background: #ffffff; border-radius: 16px; padding: 22px; margin-bottom: 20px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+    .lesson-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
+    .lesson-header h2 { margin: 0; font-size: 1.18rem; color: #312e81; }
+    .audio-btn { background: #0d9488; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .audio-btn.stop { background: #dc2626; }
+    .story-text { font-size: 0.98rem; line-height: 1.7; color: #334155; }
+    .checklist { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 16px; margin-top: 14px; }
+    .chk-item { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 0.95rem; font-weight: 600; color: #1e293b; cursor: pointer; }
+    .chk-item input { width: 18px; height: 18px; accent-color: #4f46e5; }
+    .status-banner { margin-top: 12px; padding: 12px; border-radius: 10px; background: #eef2ff; border-left: 4px solid #4f46e5; font-weight: 600; color: #312e81; font-size: 0.92rem; }
+    .nav-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
+    .nav-btn { padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.92rem; background: #1b4f72; color: #ffffff; }
+    .nav-btn.indigo { background: #4f46e5; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← পোর্টাল হোমপেজে ফিরুন</a>
+    <span>GNX13-CORE-104 • Module 04</span>
+  </div>
+
+  <div class="hero">
+    <h1>🎓🌍 Module 04: নিজের সৃষ্টি ও Open Skills Passport</h1>
+    <p>Capstone Creation, Cloud Labs & Mentorship | মুখস্থ পরীক্ষার বদলে নিজের সৃষ্টির স্বীকৃতি</p>
+  </div>
+
+  <div class="container">
+    <!-- LESSON 1 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ১: মার্কশিট নয়, তোমার সৃষ্টিই তোমার আসল পরিচয়</h2>
+        <button class="audio-btn" onclick="speakText('text1', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text1" class="story-text">
+        প্রথাগত শিক্ষাব্যবস্থায় একটি কাগজের নম্বরপত্র দিয়ে মানুষের মেধা বিচার করা হয়। কিন্তু GNX-13 ওপেন ইউনিভার্সিটিতে তোমার স্নাতক হওয়ার প্রমাণ হলো তোমার নিজের হাতে তৈরি করা কাজ—তা হতে পারে একটি বাংলা গল্পের অডিও, একটি ছোট পাইথন প্রোগ্রাম, বা গ্রামের প্রকৃতি নিয়ে একটি পর্যবেক্ষণ রিপোর্ট।
+      </div>
+    </div>
+
+    <!-- LESSON 2: INTERACTIVE GRADUATION CHECKLIST -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ২: আপনার স্নাতক প্রস্তুতি যাচাই করুন (Mastery Checklist)</h2>
+        <button class="audio-btn" onclick="speakText('text2', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text2" class="story-text">
+        নিচের ৪টি ধাপ সম্পন্ন হলেই আপনি মূল পোর্টাল থেকে নিজের অফিশিয়াল <strong>Open Skills Passport</strong> ডাউনলোড করার জন্য প্রস্তুত! টিক দিয়ে দেখে নিন আপনার অগ্রগতি:
+      </div>
+      <div class="checklist">
+        <label class="chk-item"><input type="checkbox" onchange="updateProgress()" /> ১. আমি অন্তত একটি ভার্চুয়াল ল্যাব (Joy-Learning বা Fractal RDT) পরীক্ষা করেছি।</label>
+        <label class="chk-item"><input type="checkbox" onchange="updateProgress()" /> ২. আমি নিজের পছন্দের পথ (Explorer, Builder বা Researcher) বেছে নিয়েছি।</label>
+        <label class="chk-item"><input type="checkbox" onchange="updateProgress()" /> ৩. আমি নিজের হাতে অন্তত একটি ছোট প্রজেক্ট বা গল্প তৈরি করেছি।</label>
+        <label class="chk-item"><input type="checkbox" onchange="updateProgress()" /> ৪. আমি অন্তত ১ জন নতুন বন্ধুকে আনন্দের সাথে শেখানোর শপথ নিয়েছি।</label>
+        <div id="progStatus" class="status-banner">অগ্রগতি: ০ / ৪টি ধাপ সম্পন্ন হয়েছে — নিজের গতিতে এগিয়ে চলুন!</div>
+      </div>
+    </div>
+
+    <!-- LESSON 3 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ৩: "Each One, Teach One" — জ্ঞান ছড়িয়ে দেওয়ার আনন্দ</h2>
+        <button class="audio-btn" onclick="speakText('text3', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text3" class="story-text">
+        একটি প্রদীপ থেকে যেমন হাজার প্রদীপ জ্বালানো যায়, তেমনই তুমি যা শিখলে তা যখন তোমার পাশের বাড়ির কোনো ভাই-বোন বা বন্ধুকে সহজ বাংলায় বুঝিয়ে দেবে, তখনই তোমার শিক্ষা পূর্ণতা পাবে। এই বন্ধুত্ব ও সহযোগিতাই আমাদের ওপেন ইউনিভার্সিটির আসল শক্তি।
+      </div>
+    </div>
+
+    <div class="nav-footer">
+      <a class="nav-btn" href="https://github.com" target="_blank">📄 Download Module 04 PDF</a>
+      <a class="nav-btn indigo" href="index.html">🎓 এখনই Open Skills Passport তৈরি করুন →</a>
+    </div>
+  </div>
+
+  <script>
+    function speakText(id, btn) {
+      if (!('speechSynthesis' in window)) {
+        alert('দুঃখিত, আপনার ব্রাউজারে অডিও ভয়েস সাপোর্ট নেই।');
+        return;
+      }
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+        return;
+      }
+      const text = document.getElementById(id).innerText;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'bn-IN';
+      utter.rate = 0.95;
+      btn.innerText = '⏹ থামুন';
+      btn.classList.add('stop');
+      utter.onend = () => {
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function updateProgress() {
+      const boxes = document.querySelectorAll('.chk-item input[type="checkbox"]');
+      let count = 0;
+      boxes.forEach(b => { if (b.checked) count++; });
+      const banner = document.getElementById('progStatus');
+      if (count === 4) {
+        banner.style.background = '#dcfce7';
+        banner.style.borderLeftColor = '#16a34a';
+        banner.style.color = '#14532d';
+        banner.innerText = '🎉 অভিনন্দন! ৪ / ৪টি ধাপ সম্পন্ন হয়েছে — নিচের নীল বাটনে ক্লিক করে আপনার Open Skills Passport ডাউনলোড করুন!';
+      } else {
+        banner.style.background = '#eef2ff';
+        banner.style.borderLeftColor = '#4f46e5';
+        banner.style.color = '#312e81';
+        banner.innerText = `অগ্রগতি: ${count} / ৪টি ধাপ সম্পন্ন হয়েছে — নিজের গতিতে এগিয়ে চলুন!`;
+      }
+    }
+  </script>
+</body>
+</html>
