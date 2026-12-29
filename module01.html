@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 01: আনন্দে বিজ্ঞান ও শূন্য থেকে কোডিং | GNX-13</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f4f8; color: #1e293b; margin: 0; padding: 0; }
+    .topbar { background: #0f172a; color: #ffffff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+    .topbar a { color: #fde047; text-decoration: none; font-weight: 600; }
+    .hero { background: linear-gradient(135deg, #1b4f72, #16a34a); color: #ffffff; padding: 30px 20px; text-align: center; }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.55rem; }
+    .hero p { margin: 0 auto; max-width: 680px; font-size: 0.96rem; opacity: 0.95; }
+    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .lesson-card { background: #ffffff; border-radius: 16px; padding: 22px; margin-bottom: 20px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+    .lesson-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
+    .lesson-header h2 { margin: 0; font-size: 1.18rem; color: #1b4f72; }
+    .audio-btn { background: #0d9488; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .audio-btn.stop { background: #dc2626; }
+    .story-text { font-size: 0.98rem; line-height: 1.7; color: #334155; }
+    .code-box { background: #0f172a; color: #38bdf8; padding: 14px; border-radius: 10px; font-family: monospace; font-size: 0.92rem; margin-top: 12px; overflow-x: auto; }
+    .lab-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 16px; margin-top: 14px; }
+    .slider-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 12px; }
+    @media (max-width: 600px) { .slider-row { grid-template-columns: 1fr; } }
+    label { font-size: 0.86rem; font-weight: 700; color: #1b4f72; display: flex; justify-content: space-between; margin-bottom: 4px; }
+    input[type="range"] { width: 100%; accent-color: #16a34a; }
+    canvas { width: 100%; height: 180px; background: #ffffff; border-radius: 8px; border: 1px solid #cbd5e1; display: block; }
+    .nav-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
+    .nav-btn { padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.92rem; background: #1b4f72; color: #ffffff; }
+    .nav-btn.green { background: #16a34a; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← পোর্টাল হোমপেজে ফিরুন</a>
+    <span>GNX13-CORE-101 • Module 01</span>
+  </div>
+
+  <div class="hero">
+    <h1>💻🌱 Module 01: আনন্দে বিজ্ঞান ও শূন্য থেকে কোডিং</h1>
+    <p>Science & Coding with Joy — Zero to Creation | কোনো মুখস্থ নয়, গল্প ও খেলার ছলে শেখা</p>
+  </div>
+
+  <div class="container">
+    <!-- WEEK 1 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ১: প্রকৃতির ভেতরেই লুকিয়ে আছে লজিক (Algorithm)</h2>
+        <button class="audio-btn" onclick="speakText('text1', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text1" class="story-text">
+        অ্যালগরিদম শুনে ভয় পাওয়ার কিছু নেই! সকালে ঘুম থেকে উঠে দাঁত মাজা, এক কাপ চা বানানো, কিংবা আকাশে কালো মেঘ দেখলে ছাতা খোলা—এই প্রতিটি কাজের ধাপই হলো একেকটি অ্যালগরিদম। কম্পিউটারকে আমাদের মনের ভাষা বোঝানোর প্রথম ধাপ হলো নিজের দৈনন্দিন কাজগুলোকে পরপর সাজিয়ে ভাবা।
+      </div>
+    </div>
+
+    <!-- WEEK 2 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ২: পাইথন (Python) ভাষার সাথে প্রথম বন্ধুত্ব</h2>
+        <button class="audio-btn" onclick="speakText('text2', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text2" class="story-text">
+        পাইথন হলো পৃথিবীর সবচেয়ে সহজ প্রোগ্রামিং ভাষা—ঠিক যেন একটি রঙিন পেন্সিল! তোমার হাতের স্মার্টফোনে গুগল কোল্যাব খুলে নিচের ছোট্ট দুটি লাইন লিখলেই কম্পিউটার তোমাকে মিষ্টি করে নমস্কার জানাবে।
+      </div>
+      <div class="code-box">
+        name = "বন্ধু"<br>
+        print("নমস্কার!", name, "— GNX-13 ওপেন ইউনিভার্সিটিতে স্বাগতম!")
+      </div>
+    </div>
+
+    <!-- WEEK 3: INTERACTIVE WAVE LAB -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ৩: গণিত যখন ছবি আঁকে (পুকুরের ঢেউ সিমুলেটর ল্যাব)</h2>
+        <button class="audio-btn" onclick="speakText('text3', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text3" class="story-text">
+        শান্ত পুকুরের জলে একটি ছোট ঢিল ছুড়লে যেমন গোল গোল ঢেউ ছড়িয়ে পড়ে, গণিতের সাইন তরঙ্গ ঠিক সেই ঢেউয়ের ছবি আঁকে। নিচের স্লাইডার দুটি সরিয়ে নিজের হাতে ঢেউয়ের উচ্চতা ও গতি বদলে দেখো!
+      </div>
+      <div class="lab-box">
+        <div class="slider-row">
+          <div>
+            <label><span>ঢেউয়ের উচ্চতা (Amplitude):</span> <span id="ampVal">1.0</span></label>
+            <input type="range" id="amp" min="0.2" max="1.8" step="0.1" value="1.0" oninput="drawWave()" />
+          </div>
+          <div>
+            <label><span>ঢেউয়ের গতি / কম্পাঙ্ক (Frequency):</span> <span id="freqVal">2.0</span></label>
+            <input type="range" id="freq" min="0.5" max="6.0" step="0.5" value="2.0" oninput="drawWave()" />
+          </div>
+        </div>
+        <canvas id="waveCanvas" width="760" height="180"></canvas>
+      </div>
+    </div>
+
+    <div class="nav-footer">
+      <a class="nav-btn" href="https://github.com" target="_blank">📄 Download Official PDF</a>
+      <a class="nav-btn green" href="index.html">🎓 Open Skills Passport তৈরি করুন →</a>
+    </div>
+  </div>
+
+  <script>
+    function speakText(id, btn) {
+      if (!('speechSynthesis' in window)) {
+        alert('দুঃখিত, আপনার ব্রাউজারে অডিও ভয়েস সাপোর্ট নেই।');
+        return;
+      }
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+        return;
+      }
+      const text = document.getElementById(id).innerText;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'bn-IN';
+      utter.rate = 0.95;
+      btn.innerText = '⏹ থামুন';
+      btn.classList.add('stop');
+      utter.onend = () => {
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    const canvas = document.getElementById('waveCanvas');
+    const ctx = canvas.getContext('2d');
+
+    function drawWave() {
+      const A = parseFloat(document.getElementById('amp').value);
+      const f = parseFloat(document.getElementById('freq').value);
+      document.getElementById('ampVal').innerText = A.toFixed(1);
+      document.getElementById('freqVal').innerText = f.toFixed(1);
+
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+
+      // Center Water Line
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(0, H / 2); ctx.lineTo(W, H / 2); ctx.stroke();
+
+      // Sine Wave
+      ctx.strokeStyle = '#0284c7';
+      ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      for (let x = 0; x <= W; x++) {
+        const t = (x / W) * Math.PI * 2 * f;
+        const y = H / 2 - Math.sin(t) * (H * 0.24 * A);
+        if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+    }
+
+    drawWave();
+  </script>
+</body>
+</html>
