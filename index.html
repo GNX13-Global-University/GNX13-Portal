@@ -13,10 +13,10 @@
     .badges { margin-top: 14px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; font-size: 0.84rem; }
     .badge { background: rgba(255, 255, 255, 0.16); padding: 5px 12px; border-radius: 20px; color: #fef08a; text-decoration: none; font-weight: 600; }
     .container { max-width: 1060px; margin: 28px auto; padding: 0 18px; }
-    .section-title { font-size: 1.22rem; color: #1b4f72; margin: 24px 0 14px 0; border-left: 5px solid #0d9488; padding-left: 10px; }
+    .section-title { font-size: 1.25rem; color: #1b4f72; margin: 28px 0 14px 0; border-left: 5px solid #0d9488; padding-left: 10px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
     .card { background: #ffffff; border-radius: 16px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); border: 1px solid #e2e8f0; overflow: hidden; display: flex; flex-direction: column; }
-    .card-banner { height: 105px; display: flex; align-items: center; justify-content: center; font-size: 2.8rem; color: white; }
+    .card-banner { height: 100px; display: flex; align-items: center; justify-content: center; font-size: 2.7rem; color: white; }
     .b-blue { background: linear-gradient(135deg, #1e3a8a, #0284c7); }
     .b-purple { background: linear-gradient(135deg, #4c1d95, #0d9488); }
     .b-green { background: linear-gradient(135deg, #14532d, #16a34a); }
@@ -27,8 +27,21 @@
     .tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #0d9488; margin-bottom: 6px; }
     .card-body h3 { margin: 0 0 8px 0; font-size: 1.1rem; color: #0f172a; }
     .card-body p { margin: 0 0 16px 0; font-size: 0.9rem; color: #475569; line-height: 1.5; flex: 1; }
-    .btn { display: inline-block; text-align: center; padding: 10px 14px; border-radius: 10px; background: #1b4f72; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .btn { display: inline-block; text-align: center; padding: 10px 14px; border-radius: 10px; background: #1b4f72; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 0.9rem; border: none; cursor: pointer; }
     .btn.green { background: #0d9488; }
+
+    /* Open Skills Passport Generator Styles */
+    .passport-section { background: #ffffff; border-radius: 18px; padding: 22px; box-shadow: 0 8px 26px rgba(0,0,0,0.07); border: 1px solid #cbd5e1; margin-top: 12px; }
+    .p-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 22px; align-items: center; }
+    @media (max-width: 800px) { .p-grid { grid-template-columns: 1fr; } }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; color: #1b4f72; margin-bottom: 4px; }
+    .form-group input, .form-group select { width: 100%; padding: 9px 11px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.92rem; }
+    .canvas-preview { text-align: center; background: #f1f5f9; padding: 12px; border-radius: 12px; border: 1px dashed #94a3b8; }
+    canvas#passportCanvas { width: 100%; max-width: 520px; height: auto; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+
+    /* Pledge Box */
+    .pledge-box { background: linear-gradient(135deg, #ecfdf5, #eff6ff); border-left: 5px solid #0d9488; padding: 18px 20px; border-radius: 12px; margin-top: 26px; font-size: 0.95rem; line-height: 1.6; }
     .footer { text-align: center; padding: 24px 16px; margin-top: 36px; background: #0f172a; color: #cbd5e1; font-size: 0.86rem; line-height: 1.6; }
     .footer a { color: #fde047; text-decoration: none; }
   </style>
@@ -47,13 +60,14 @@
   </div>
 
   <div class="container">
-    <h2 class="section-title">🔬 Live Interactive Virtual Labs (জীবন্ত ডিজিটাল ল্যাবরেটরি)</h2>
+    <!-- SECTION 1: LIVE LABS -->
+    <h2 class="section-title">1. Live Interactive Virtual Labs (জীবন্ত ডিজিটাল ল্যাবরেটরি)</h2>
     <div class="grid">
       <div class="card">
         <div class="card-banner b-blue">🧠📈</div>
         <div class="card-body">
           <div class="tag">Live Web App • Education & Neuroscience</div>
-          <h3>1. GNX-13 Joy-Learning Simulator</h3>
+          <h3>GNX-13 Joy-Learning Simulator</h3>
           <p>পরীক্ষার ভয় কমালে এবং নিজের আনন্দ (J) বাড়ালে ১ থেকে ২ বছরে শেখার গতি কীভাবে ৯০%-এর ওপরে পৌঁছে যায়, তা স্লাইডার সরিয়ে নিজের ফোনেই পরীক্ষা করুন।</p>
           <a class="btn" href="https://huggingface.co" target="_blank">Launch Simulator →</a>
         </div>
@@ -63,14 +77,15 @@
         <div class="card-banner b-purple">🧬🌊</div>
         <div class="card-body">
           <div class="tag">Live Web App • 2D Biophysics Lab</div>
-          <h3>2. Fractal RDT 2D Biophysics Simulator</h3>
+          <h3>Fractal RDT 2D Biophysics Simulator</h3>
           <p>দামি মাইক্রোস্কোপ বা ল্যাব ছাড়াই কম্পিউটারের পর্দায় ফ্র্যাক্টাল কোষীয় ক্ষেত্র, অনুরণন (Resonance) এবং তরঙ্গের রঙিন গতিবিধি হাতে-কলমে পরীক্ষা করুন।</p>
           <a class="btn green" href="https://huggingface.co" target="_blank">Open Virtual Lab →</a>
         </div>
       </div>
     </div>
 
-    <h2 class="section-title">📚 Foundation Core Curriculum (৪টি ফ্রি কোর্স মডিউল)</h2>
+    <!-- SECTION 2: CURRICULUM MODULES -->
+    <h2 class="section-title">2. Foundation Core Curriculum (৪টি ফ্রি কোর্স মডিউল)</h2>
     <div class="grid">
       <div class="card">
         <div class="card-banner b-green">💻🌱</div>
@@ -78,7 +93,7 @@
           <div class="tag">Course Module 01 • GNX13-CORE-101</div>
           <h3>আনন্দে বিজ্ঞান ও শূন্য থেকে কোডিং</h3>
           <p>Science & Coding with Joy: কোনো পূর্ব অভিজ্ঞতা ছাড়াই প্রকৃতির লজিক ও Python কোডিংয়ের মাধ্যমে ছবি আঁকা ও সৃষ্টির প্রথম পাঠ।</p>
-          <a class="btn" href="https://github.com" target="_blank">Start Module 01 →</a>
+          <a class="btn" href="https://github.com" target="_blank">Open Module 01 →</a>
         </div>
       </div>
 
@@ -88,7 +103,7 @@
           <div class="tag">Course Module 02 • GNX13-CORE-102</div>
           <h3>ল্যাব ছাড়াই বিজ্ঞান ও প্রকৃতি পর্যবেক্ষণ</h3>
           <p>Lab-Free Citizen Science & Living Heritage: রান্নাঘর, সূর্যের ছায়া এবং গ্রামের প্রবীণ কারিগরদের লোকজ্ঞানের ভেতর থেকে বিজ্ঞান আবিষ্কার।</p>
-          <a class="btn" href="https://github.com" target="_blank">Start Module 02 →</a>
+          <a class="btn" href="https://github.com" target="_blank">Open Module 02 →</a>
         </div>
       </div>
 
@@ -98,7 +113,7 @@
           <div class="tag">Course Module 03 • GNX13-CORE-103</div>
           <h3>স্বাধীন গবেষণা ও বিশ্বকে জানানো</h3>
           <p>From Curiosity to Open Publishing: সাধারণ কৌতূহল থেকে তথ্য সংগ্রহ, রিপোর্ট লেখা এবং Zenodo (CERN)-এ স্থায়ী DOI-সহ প্রকাশ করার গাইড।</p>
-          <a class="btn" href="https://github.com" target="_blank">Start Module 03 →</a>
+          <a class="btn" href="https://github.com" target="_blank">Open Module 03 →</a>
         </div>
       </div>
 
@@ -108,9 +123,54 @@
           <div class="tag">Course Module 04 • GNX13-CORE-104</div>
           <h3>নিজের সৃষ্টি ও Open Skills Passport</h3>
           <p>Capstone Creation & Mentorship: মার্কশিটের বদলে নিজের তৈরি প্রজেক্ট পোর্টফোলিও গঠন এবং "Each One, Teach One" মেন্টরশিপ।</p>
-          <a class="btn" href="https://github.com" target="_blank">Start Module 04 →</a>
+          <a class="btn" href="https://github.com" target="_blank">Open Module 04 →</a>
         </div>
       </div>
+    </div>
+
+    <!-- SECTION 3: LIVE OPEN SKILLS PASSPORT GENERATOR -->
+    <h2 class="section-title">3. Open Skills Passport Generator (মার্কশিটের বিকল্প ডিজিটাল কার্ড)</h2>
+    <div class="passport-section">
+      <p style="margin-top:0; color:#475569; font-size:0.94rem;">কোনো মুখস্থ পরীক্ষা নয়—আপনার শেখা মডিউল ও নিজের তৈরি কাজের তথ্য দিয়ে নিচে নিজের অফিশিয়াল <strong>GNX-13 Open Skills Passport</strong> কার্ড তৈরি করে ডাউনলোড করুন:</p>
+      <div class="p-grid">
+        <div>
+          <div class="form-group">
+            <label>শিক্ষার্থীর নাম (Learner Name):</label>
+            <input type="text" id="pName" value="Ayan Mondal" oninput="drawPassport()" />
+          </div>
+          <div class="form-group">
+            <label>গ্রাম / শহর (Location):</label>
+            <input type="text" id="pLoc" value="Moyna, Purba Medinipur" oninput="drawPassport()" />
+          </div>
+          <div class="form-group">
+            <label>পছন্দের পথ (Chosen Pathway):</label>
+            <select id="pTrack" onchange="drawPassport()">
+              <option value="Explorer Track (Curiosity & Storytelling)">1. Explorer Track (Curiosity & Storytelling)</option>
+              <option value="Builder Track (Coding & Creation)" selected>2. Builder Track (Coding & Creation)</option>
+              <option value="Researcher Track (Citizen Science & Publishing)">3. Researcher Track (Citizen Science & Publishing)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>সম্পন্ন করা মডিউল (Completed Modules):</label>
+            <input type="text" id="pMod" value="Modules 01–04 (Foundation Core)" oninput="drawPassport()" />
+          </div>
+          <div class="form-group">
+            <label>নিজের প্রজেক্ট / প্রমাণ লিংক (Project / DOI / GitHub):</label>
+            <input type="text" id="pProof" value="https://github.com" oninput="drawPassport()" />
+          </div>
+          <button class="btn green" style="width:100%; margin-top:6px;" onclick="downloadPassport()">📥 Download Open Skills Passport (PNG)</button>
+        </div>
+
+        <div class="canvas-preview">
+          <canvas id="passportCanvas" width="760" height="440"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: EACH ONE TEACH ONE PLEDGE -->
+    <div class="pledge-box">
+      <strong>🤝 4. "Each One, Teach One" — জ্ঞান ছড়িয়ে দেওয়ার অঙ্গীকার:</strong><br>
+      GNX-13 ওপেন ইউনিভার্সিটির প্রতিটি শিক্ষার্থী পাসপোর্ট অর্জনের পর নিজের গ্রাম বা শহরের অন্তত <strong>১ জন নতুন বন্ধুকে</strong> মাতৃভাষায় আনন্দের সাথে বিজ্ঞান ও কোডিং শেখানোর অঙ্গীকার করেন। কোনো ফান্ডিং বা দেয়াল ছাড়াই এভাবেই আমাদের উন্মুক্ত বিশ্ববিদ্যালয় ছড়িয়ে পড়ছে বিশ্বজুড়ে।
     </div>
   </div>
 
@@ -119,5 +179,110 @@
     Openly licensed under CC BY 4.0 & MIT License | <a href="https://doi.org" target="_blank">Whitepaper (Zenodo)</a> • <a href="https://doi.org" target="_blank">All Modules PDF (Zenodo)</a>
   </div>
 
+  <script>
+    const pCanvas = document.getElementById('passportCanvas');
+    const pCtx = pCanvas.getContext('2d');
+
+    function drawPassport() {
+      const name = document.getElementById('pName').value || 'Learner Name';
+      const loc = document.getElementById('pLoc').value || 'Global Open Campus';
+      const track = document.getElementById('pTrack').value;
+      const mod = document.getElementById('pMod').value || 'Foundation Core';
+      const proof = document.getElementById('pProof').value || 'GNX-13 Open Archive';
+      const dateStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+
+      pCtx.fillStyle = '#ffffff';
+      pCtx.fillRect(0, 0, 760, 440);
+
+      pCtx.strokeStyle = '#1b4f72';
+      pCtx.lineWidth = 8;
+      pCtx.strokeRect(12, 12, 736, 416);
+
+      pCtx.strokeStyle = '#0d9488';
+      pCtx.lineWidth = 2;
+      pCtx.strokeRect(22, 22, 716, 396);
+
+      const grad = pCtx.createLinearGradient(22, 22, 738, 110);
+      grad.addColorStop(0, '#1b4f72');
+      grad.addColorStop(1, '#0f766e');
+      pCtx.fillStyle = grad;
+      pCtx.fillRect(22, 22, 716, 88);
+
+      pCtx.fillStyle = '#ffffff';
+      pCtx.font = 'bold 22px sans-serif';
+      pCtx.fillText('GNX-13 OPEN-SOURCE GLOBAL UNIVERSITY', 45, 58);
+      pCtx.font = 'bold 15px sans-serif';
+      pCtx.fillStyle = '#fde047';
+      pCtx.fillText('VERIFIABLE OPEN SKILLS PASSPORT  |  JOY-DRIVEN MASTERY', 45, 86);
+
+      pCtx.fillStyle = '#64748b';
+      pCtx.font = 'bold 13px sans-serif';
+      pCtx.fillText('LEARNER / CREATOR NAME', 45, 145);
+      pCtx.fillStyle = '#0f172a';
+      pCtx.font = 'bold 26px sans-serif';
+      pCtx.fillText(name, 45, 175);
+
+      pCtx.fillStyle = '#64748b';
+      pCtx.font = 'bold 13px sans-serif';
+      pCtx.fillText('COMMUNITY / LOCATION', 45, 212);
+      pCtx.fillStyle = '#1e293b';
+      pCtx.font = '16px sans-serif';
+      pCtx.fillText(loc, 45, 234);
+
+      pCtx.fillStyle = '#64748b';
+      pCtx.font = 'bold 13px sans-serif';
+      pCtx.fillText('CHOSEN VOLUNTARY PATHWAY', 45, 270);
+      pCtx.fillStyle = '#0d9488';
+      pCtx.font = 'bold 16px sans-serif';
+      pCtx.fillText(track, 45, 292);
+
+      pCtx.fillStyle = '#64748b';
+      pCtx.font = 'bold 13px sans-serif';
+      pCtx.fillText('COMPLETED CURRICULUM & PROOF OF WORK', 45, 326);
+      pCtx.fillStyle = '#1e293b';
+      pCtx.font = '15px sans-serif';
+      pCtx.fillText(mod + '  •  ' + proof, 45, 348);
+
+      pCtx.beginPath();
+      pCtx.arc(645, 215, 56, 0, Math.PI * 2);
+      pCtx.fillStyle = '#ecfdf5';
+      pCtx.fill();
+      pCtx.lineWidth = 3;
+      pCtx.strokeStyle = '#0d9488';
+      pCtx.stroke();
+
+      pCtx.fillStyle = '#0f766e';
+      pCtx.font = 'bold 13px sans-serif';
+      pCtx.textAlign = 'center';
+      pCtx.fillText('ZERO EXAM', 645, 205);
+      pCtx.fillText('100% OPEN', 645, 223);
+      pCtx.fillText('VERIFIED', 645, 241);
+      pCtx.textAlign = 'left';
+
+      pCtx.strokeStyle = '#cbd5e1';
+      pCtx.lineWidth = 1;
+      pCtx.beginPath();
+      pCtx.moveTo(45, 372);
+      pCtx.lineTo(715, 372);
+      pCtx.stroke();
+
+      pCtx.fillStyle = '#475569';
+      pCtx.font = '12px sans-serif';
+      pCtx.fillText('Issued Date: ' + dateStr + '  |  Framework DOI: 10.5281/zenodo.25742551', 45, 396);
+      pCtx.fillStyle = '#1b4f72';
+      pCtx.font = 'bold 12px sans-serif';
+      pCtx.fillText('Architect: Sayandeep Das (ORCID: 0009-0008-7242-1310)', 415, 396);
+    }
+
+    function downloadPassport() {
+      const link = document.createElement('a');
+      const rawName = (document.getElementById('pName').value || 'Learner').replace(/\s+/g, '_');
+      link.download = 'GNX13_Open_Skills_Passport_' + rawName + '.png';
+      link.href = pCanvas.toDataURL('image/png');
+      link.click();
+    }
+
+    drawPassport();
+  </script>
 </body>
 </html>
