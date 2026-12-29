@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 02: ল্যাব ছাড়াই বিজ্ঞান ও প্রকৃতি পর্যবেক্ষণ | GNX-13</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f4f8; color: #1e293b; margin: 0; padding: 0; }
+    .topbar { background: #0f172a; color: #ffffff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+    .topbar a { color: #fde047; text-decoration: none; font-weight: 600; }
+    .hero { background: linear-gradient(135deg, #9a3412, #ea580c); color: #ffffff; padding: 30px 20px; text-align: center; }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.55rem; }
+    .hero p { margin: 0 auto; max-width: 680px; font-size: 0.96rem; opacity: 0.95; }
+    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .lesson-card { background: #ffffff; border-radius: 16px; padding: 22px; margin-bottom: 20px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+    .lesson-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
+    .lesson-header h2 { margin: 0; font-size: 1.18rem; color: #9a3412; }
+    .audio-btn { background: #0d9488; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .audio-btn.stop { background: #dc2626; }
+    .story-text { font-size: 0.98rem; line-height: 1.7; color: #334155; }
+    .lab-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 16px; margin-top: 14px; }
+    .ph-btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .ph-btn { padding: 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #ffffff; font-weight: 600; font-size: 0.88rem; cursor: pointer; }
+    .ph-btn:hover { background: #fef3c7; border-color: #d97706; }
+    .paper-strip { padding: 18px; border-radius: 10px; text-align: center; font-weight: 700; font-size: 1rem; background: #facc15; color: #422006; transition: all 0.4s ease; border: 2px dashed #b45309; }
+    label { font-size: 0.9rem; font-weight: 700; color: #9a3412; display: flex; justify-content: space-between; margin-bottom: 6px; }
+    input[type="range"] { width: 100%; accent-color: #ea580c; margin-bottom: 12px; }
+    canvas { width: 100%; height: 190px; background: #e0f2fe; border-radius: 10px; border: 1px solid #bae6fd; display: block; }
+    .nav-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
+    .nav-btn { padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.92rem; background: #1b4f72; color: #ffffff; }
+    .nav-btn.orange { background: #ea580c; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← পোর্টাল হোমপেজে ফিরুন</a>
+    <span>GNX13-CORE-102 • Module 02</span>
+  </div>
+
+  <div class="hero">
+    <h1>☀️🏺 Module 02: ল্যাব ছাড়াই বিজ্ঞান ও প্রকৃতি পর্যবেক্ষণ</h1>
+    <p>Lab-Free Citizen Science & Living Heritage | রান্নাঘর, আকাশ ও লোকজ্ঞানের ভেতর থেকে বিজ্ঞান আবিষ্কার</p>
+  </div>
+
+  <div class="container">
+    <!-- LESSON 1: KITCHEN PH LAB -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ১: রান্নাঘরের হলুদ কাগজ যখন রসায়ন ল্যাব (Natural pH)</h2>
+        <button class="audio-btn" onclick="speakText('text1', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text1" class="story-text">
+        বিজ্ঞান শেখার জন্য দামি কাঁচের বোতলের দরকার নেই! আমাদের রান্নাঘরের কাঁচা হলুদ বা জবা ফুলের পাপড়ি হলো প্রাকৃতিক নির্দেশক (Indicator)। সাদা কাগজে হলুদ মাখিয়ে শুকিয়ে নিলে তৈরি হয় হলুদ লিটমাস কাগজ। নিচের বাটনগুলোতে ক্লিক করে দেখো, লেবুর রস বা সাবান জল দিলে হলুদ কাগজের রঙ কীভাবে বদলে যায়!
+      </div>
+      <div class="lab-box">
+        <div class="ph-btns">
+          <button class="ph-btn" onclick="testPH('water')">💧 পরিষ্কার জল (Neutral)</button>
+          <button class="ph-btn" onclick="testPH('lemon')">🍋 লেবুর রস (Acid)</button>
+          <button class="ph-btn" onclick="testPH('soap')">🧼 সাবান জল (Base)</button>
+          <button class="ph-btn" onclick="testPH('lime')">🧪 চুন জল (Strong Base)</button>
+        </div>
+        <div id="paperBox" class="paper-strip">
+          হলুদ লিটমাস কাগজ প্রস্তুত — ওপরের যেকোনো তরলে ক্লিক করে পরীক্ষা করুন!
+        </div>
+      </div>
+    </div>
+
+    <!-- LESSON 2: SOLAR SHADOW LAB -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ২: উঠোনের লাঠি ও সূর্যের ছায়া ল্যাব (Solar Geometry)</h2>
+        <button class="audio-btn" onclick="speakText('text2', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text2" class="story-text">
+        হাজার বছর আগে প্রাচীন বিজ্ঞানীরা শুধু মাটিতে একটি সোজা লাঠি পুঁতে তার ছায়া মেপে পৃথিবীর পরিধি ও সময় বের করেছিলেন। নিচের স্লাইডার সরিয়ে সকাল ৭টা থেকে বিকেল ৫টা পর্যন্ত সূর্যের অবস্থানের সাথে লাঠির ছায়া কীভাবে ছোট-বড় হয়, তা নিজের চোখে দেখো!
+      </div>
+      <div class="lab-box">
+        <label><span>দিনের সময় (Time of Day):</span> <span id="timeVal">সকাল 10:00 AM</span></label>
+        <input type="range" id="hourSlider" min="7" max="17" step="0.5" value="10" oninput="drawShadow()" />
+        <canvas id="shadowCanvas" width="760" height="190"></canvas>
+      </div>
+    </div>
+
+    <!-- LESSON 3: LIVING HERITAGE -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ৩: গ্রামের কারিগর ও প্রবীণদের লোকবিজ্ঞান (Ethnoscience)</h2>
+        <button class="audio-btn" onclick="speakText('text3', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text3" class="story-text">
+        আমাদের গ্রামের কুমোর কীভাবে মাটি পোড়ানোর তাপমাত্রা বোঝেন, তাঁতি কীভাবে প্রাকৃতিক রঙ তৈরি করেন, কিংবা কৃষক কীভাবে মেঘ ও বাতাস দেখে বৃষ্টির পূর্বাভাস দেন—এই প্রতিটি অভিজ্ঞতাই হলো জীবন্ত বিজ্ঞান। তোমার এলাকার একজন কারিগরের সাথে কথা বলে তার কৌশলটি খাতায় লিখে রাখো।
+      </div>
+    </div>
+
+    <div class="nav-footer">
+      <a class="nav-btn" href="https://github.com" target="_blank">📄 Download Module 02 PDF</a>
+      <a class="nav-btn orange" href="index.html">← পোর্টালে ফিরে পরের মডিউল দেখুন</a>
+    </div>
+  </div>
+
+  <script>
+    function speakText(id, btn) {
+      if (!('speechSynthesis' in window)) {
+        alert('দুঃখিত, আপনার ব্রাউজারে অডিও ভয়েস সাপোর্ট নেই।');
+        return;
+      }
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+        return;
+      }
+      const text = document.getElementById(id).innerText;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'bn-IN';
+      utter.rate = 0.95;
+      btn.innerText = '⏹ থামুন';
+      btn.classList.add('stop');
+      utter.onend = () => {
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function testPH(type) {
+      const box = document.getElementById('paperBox');
+      if (type === 'water') {
+        box.style.background = '#facc15';
+        box.style.color = '#422006';
+        box.innerText = '💧 পরিষ্কার জল (pH ~ 7.0): কাগজের রঙ হলুদই থাকল (নিরপেক্ষ / Neutral)।';
+      } else if (type === 'lemon') {
+        box.style.background = '#fef08a';
+        box.style.color = '#713f12';
+        box.innerText = '🍋 লেবুর রস (pH ~ 2.4): অম্ল বা অ্যাসিডে হলুদ কাগজ উজ্জ্বল হালকা হলুদ থাকল!';
+      } else if (type === 'soap') {
+        box.style.background = '#ea580c';
+        box.style.color = '#ffffff';
+        box.innerText = '🧼 সাবান জল (pH ~ 9.5): ক্ষার বা Base-এর সংস্পর্শে হলুদ কাগজ কমলা-লাল হয়ে গেল!';
+      } else if (type === 'lime') {
+        box.style.background = '#991b1b';
+        box.style.color = '#ffffff';
+        box.innerText = '🧪 চুন জল (pH ~ 12.0): তীব্র ক্ষারে হলুদ কাগজ গাঢ় লালচে-খয়েরি রঙ ধারণ করল!';
+      }
+    }
+
+    const sCanvas = document.getElementById('shadowCanvas');
+    const sCtx = sCanvas.getContext('2d');
+
+    function drawShadow() {
+      const h = parseFloat(document.getElementById('hourSlider').value);
+      const ampm = h < 12 ? 'সকাল' : (h === 12 ? 'দুপুর' : 'বিকেল');
+      const dispH = h > 12 ? h - 12 : h;
+      const whole = Math.floor(dispH);
+      const mins = (dispH % 1) === 0.5 ? '30' : '00';
+      document.getElementById('timeVal').innerText = `${ampm} ${whole}:${mins}`;
+
+      const W = sCanvas.width, H = sCanvas.height;
+      sCtx.clearRect(0, 0, W, H);
+
+      // Ground
+      sCtx.fillStyle = '#dcfce7';
+      sCtx.fillRect(0, H - 35, W, 35);
+
+      // Sun Position
+      const progress = (h - 7) / 10;
+      const sunX = 70 + progress * (W - 140);
+      const sunY = 120 - Math.sin(progress * Math.PI) * 90;
+
+      sCtx.beginPath();
+      sCtx.arc(sunX, sunY, 18, 0, Math.PI * 2);
+      sCtx.fillStyle = '#f59e0b';
+      sCtx.fill();
+
+      // Stick at Center
+      const stickX = W / 2;
+      const groundY = H - 35;
+      const stickTopY = groundY - 55;
+
+      // Shadow Calculation
+      const shadowLen = (12 - h) * 38;
+      sCtx.strokeStyle = '#334155';
+      sCtx.lineWidth = 6;
+      sCtx.beginPath();
+      sCtx.moveTo(stickX, groundY);
+      sCtx.lineTo(stickX + shadowLen, groundY);
+      sCtx.stroke();
+
+      // Vertical Stick
+      sCtx.strokeStyle = '#78350f';
+      sCtx.lineWidth = 5;
+      sCtx.beginPath();
+      sCtx.moveTo(stickX, groundY);
+      sCtx.lineTo(stickX, stickTopY);
+      sCtx.stroke();
+
+      // Sun Ray Dashed Line
+      sCtx.save();
+      sCtx.setLineDash([4, 4]);
+      sCtx.strokeStyle = 'rgba(245, 158, 11, 0.5)';
+      sCtx.lineWidth = 1.5;
+      sCtx.beginPath();
+      sCtx.moveTo(sunX, sunY);
+      sCtx.lineTo(stickX + shadowLen, groundY);
+      sCtx.stroke();
+      sCtx.restore();
+
+      sCtx.fillStyle = '#0f172a';
+      sCtx.font = 'bold 13px sans-serif';
+      sCtx.fillText(`ছায়ার দৈর্ঘ্য (Shadow Length): ${Math.abs(Math.round(shadowLen * 0.8)) + 8} cm`, 20, 26);
+    }
+
+    drawShadow();
+  </script>
+</body>
+</html>
