@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GNX-13 Open-Source Global University Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f8fafc; color: #1e293b; margin: 0; padding: 0; }
+    .hero { background: linear-gradient(135deg, #1b4f72, #0f766e); color: #ffffff; padding: 36px 20px; text-align: center; }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.7rem; }
+    .hero p { margin: 6px auto; max-width: 720px; font-size: 0.98rem; opacity: 0.95; line-height: 1.5; }
+    .badges { margin-top: 14px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; font-size: 0.84rem; }
+    .badge { background: rgba(255, 255, 255, 0.16); padding: 5px 12px; border-radius: 20px; color: #fef08a; text-decoration: none; font-weight: 600; }
+    .container { max-width: 1060px; margin: 28px auto; padding: 0 18px; }
+    .section-title { font-size: 1.22rem; color: #1b4f72; margin: 24px 0 14px 0; border-left: 5px solid #0d9488; padding-left: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: #ffffff; border-radius: 16px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); border: 1px solid #e2e8f0; overflow: hidden; display: flex; flex-direction: column; }
+    .card-banner { height: 105px; display: flex; align-items: center; justify-content: center; font-size: 2.8rem; color: white; }
+    .b-blue { background: linear-gradient(135deg, #1e3a8a, #0284c7); }
+    .b-purple { background: linear-gradient(135deg, #4c1d95, #0d9488); }
+    .b-green { background: linear-gradient(135deg, #14532d, #16a34a); }
+    .b-amber { background: linear-gradient(135deg, #9a3412, #ea580c); }
+    .b-teal { background: linear-gradient(135deg, #115e59, #0891b2); }
+    .b-indigo { background: linear-gradient(135deg, #312e81, #4f46e5); }
+    .card-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
+    .tag { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #0d9488; margin-bottom: 6px; }
+    .card-body h3 { margin: 0 0 8px 0; font-size: 1.1rem; color: #0f172a; }
+    .card-body p { margin: 0 0 16px 0; font-size: 0.9rem; color: #475569; line-height: 1.5; flex: 1; }
+    .btn { display: inline-block; text-align: center; padding: 10px 14px; border-radius: 10px; background: #1b4f72; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .btn.green { background: #0d9488; }
+    .footer { text-align: center; padding: 24px 16px; margin-top: 36px; background: #0f172a; color: #cbd5e1; font-size: 0.86rem; line-height: 1.6; }
+    .footer a { color: #fde047; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>🌍 GNX-13 Open-Source Global University</h1>
+    <p>জিএনএক্স-১৩: আনন্দভিত্তিক, বহুভাষিক ও নমনীয় (১ থেকে ২ বছরের) উন্মুক্ত বিশ্ব-বিশ্ববিদ্যালয় পোর্টাল</p>
+    <p style="font-size:0.88rem;">পরীক্ষার ভয় ছাড়াই নিজের আনন্দে শিখুন, তৈরি করুন এবং গবেষণা করুন — সবার জন্য ১০০% বিনামূল্যে।</p>
+    <div class="badges">
+      <a class="badge" href="https://orcid.org" target="_blank">Architect: Sayandeep Das</a>
+      <a class="badge" href="https://doi.org" target="_blank">Framework DOI: 10.5281/zenodo.25742551</a>
+      <a class="badge" href="https://doi.org" target="_blank">Curriculum DOI: 10.5281/zenodo.25751133</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title">🔬 Live Interactive Virtual Labs (জীবন্ত ডিজিটাল ল্যাবরেটরি)</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-banner b-blue">🧠📈</div>
+        <div class="card-body">
+          <div class="tag">Live Web App • Education & Neuroscience</div>
+          <h3>1. GNX-13 Joy-Learning Simulator</h3>
+          <p>পরীক্ষার ভয় কমালে এবং নিজের আনন্দ (J) বাড়ালে ১ থেকে ২ বছরে শেখার গতি কীভাবে ৯০%-এর ওপরে পৌঁছে যায়, তা স্লাইডার সরিয়ে নিজের ফোনেই পরীক্ষা করুন।</p>
+          <a class="btn" href="https://huggingface.co" target="_blank">Launch Simulator →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner b-purple">🧬🌊</div>
+        <div class="card-body">
+          <div class="tag">Live Web App • 2D Biophysics Lab</div>
+          <h3>2. Fractal RDT 2D Biophysics Simulator</h3>
+          <p>দামি মাইক্রোস্কোপ বা ল্যাব ছাড়াই কম্পিউটারের পর্দায় ফ্র্যাক্টাল কোষীয় ক্ষেত্র, অনুরণন (Resonance) এবং তরঙ্গের রঙিন গতিবিধি হাতে-কলমে পরীক্ষা করুন।</p>
+          <a class="btn green" href="https://huggingface.co" target="_blank">Open Virtual Lab →</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">📚 Foundation Core Curriculum (৪টি ফ্রি কোর্স মডিউল)</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-banner b-green">💻🌱</div>
+        <div class="card-body">
+          <div class="tag">Course Module 01 • GNX13-CORE-101</div>
+          <h3>আনন্দে বিজ্ঞান ও শূন্য থেকে কোডিং</h3>
+          <p>Science & Coding with Joy: কোনো পূর্ব অভিজ্ঞতা ছাড়াই প্রকৃতির লজিক ও Python কোডিংয়ের মাধ্যমে ছবি আঁকা ও সৃষ্টির প্রথম পাঠ।</p>
+          <a class="btn" href="https://github.com" target="_blank">Start Module 01 →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner b-amber">☀️🏺</div>
+        <div class="card-body">
+          <div class="tag">Course Module 02 • GNX13-CORE-102</div>
+          <h3>ল্যাব ছাড়াই বিজ্ঞান ও প্রকৃতি পর্যবেক্ষণ</h3>
+          <p>Lab-Free Citizen Science & Living Heritage: রান্নাঘর, সূর্যের ছায়া এবং গ্রামের প্রবীণ কারিগরদের লোকজ্ঞানের ভেতর থেকে বিজ্ঞান আবিষ্কার।</p>
+          <a class="btn" href="https://github.com" target="_blank">Start Module 02 →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner b-teal">🔍📄</div>
+        <div class="card-body">
+          <div class="tag">Course Module 03 • GNX13-CORE-103</div>
+          <h3>স্বাধীন গবেষণা ও বিশ্বকে জানানো</h3>
+          <p>From Curiosity to Open Publishing: সাধারণ কৌতূহল থেকে তথ্য সংগ্রহ, রিপোর্ট লেখা এবং Zenodo (CERN)-এ স্থায়ী DOI-সহ প্রকাশ করার গাইড।</p>
+          <a class="btn" href="https://github.com" target="_blank">Start Module 03 →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner b-indigo">🎓🌍</div>
+        <div class="card-body">
+          <div class="tag">Course Module 04 • GNX13-CORE-104</div>
+          <h3>নিজের সৃষ্টি ও Open Skills Passport</h3>
+          <p>Capstone Creation & Mentorship: মার্কশিটের বদলে নিজের তৈরি প্রজেক্ট পোর্টফোলিও গঠন এবং "Each One, Teach One" মেন্টরশিপ।</p>
+          <a class="btn" href="https://github.com" target="_blank">Start Module 04 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>GNX-13 Open-Source Global University</strong> | Architected by Sayandeep Das (Moyna, Purba Medinipur, West Bengal, India)<br>
+    Openly licensed under CC BY 4.0 & MIT License | <a href="https://doi.org" target="_blank">Whitepaper (Zenodo)</a> • <a href="https://doi.org" target="_blank">All Modules PDF (Zenodo)</a>
+  </div>
+
+</body>
+</html>
