@@ -44,7 +44,7 @@
 </head>
 <body>
 
-  <div class="hero">
+   <div class="hero">
     <h1>🌍 GNX-13 Open-Source Global University</h1>
     <p>জিএনএক্স-১৩: আনন্দভিত্তিক, বহুভাষিক ও নমনীয় (১ থেকে ২ বছরের) উন্মুক্ত বিশ্ব-বিশ্ববিদ্যালয় পোর্টাল</p>
     <p style="font-size:0.88rem;">পরীক্ষার ভয় ছাড়াই নিজের আনন্দে শিখুন, তৈরি করুন এবং গবেষণা করুন — সবার জন্য ১০০% বিনামূল্যে।</p>
@@ -64,7 +64,7 @@
           <div class="tag">Live Web App • Education & Neuroscience</div>
           <h3>GNX-13 Joy-Learning Simulator</h3>
           <p>পরীক্ষার ভয় কমালে এবং নিজের আনন্দ (J) বাড়ালে ১ থেকে ২ বছরে শেখার গতি কীভাবে ৯০%-এর ওপরে পৌঁছে যায়, তা স্লাইডার সরিয়ে নিজের ফোনেই পরীক্ষা করুন।</p>
-          <a class="btn" href="https://huggingface.co" target="_blank">Launch Simulator →</a>
+          <a class="btn" id="sim1Btn" href="#" target="_blank">Launch Simulator →</a>
         </div>
       </div>
 
@@ -74,10 +74,15 @@
           <div class="tag">Live Web App • 2D Biophysics Lab</div>
           <h3>Fractal RDT 2D Biophysics Simulator</h3>
           <p>দামি মাইক্রোস্কোপ বা ল্যাব ছাড়াই কম্পিউটারের পর্দায় ফ্র্যাক্টাল কোষীয় ক্ষেত্র, অনুরণন (Resonance) এবং তরঙ্গের রঙিন গতিবিধি হাতে-কলমে পরীক্ষা করুন।</p>
-          <a class="btn green" href="https://huggingface.co" target="_blank">Open Virtual Lab →</a>
+          <a class="btn green" id="sim2Btn" href="#" target="_blank">Open Virtual Lab →</a>
         </div>
       </div>
     </div>
+
+    <script>
+      document.getElementById('sim1Btn').href = 'https://huggingface.co' + '/spaces/sayandeep-rdt/gnx13-learning-simulator';
+      document.getElementById('sim2Btn').href = 'https://huggingface.co' + '/spaces/sayandeep-rdt/fractal-rdt-simulator';
+    </script>
 
     <h2 class="section-title">2. Foundation Core Curriculum (৪টি ইন্টারেক্টিভ পাঠশালা মডিউল)</h2>
     <div class="grid">
