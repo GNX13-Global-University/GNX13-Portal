@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 03: স্বাধীন গবেষণা ও বিশ্বকে জানানো | GNX-13</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f0f4f8; color: #1e293b; margin: 0; padding: 0; }
+    .topbar { background: #0f172a; color: #ffffff; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; }
+    .topbar a { color: #fde047; text-decoration: none; font-weight: 600; }
+    .hero { background: linear-gradient(135deg, #115e59, #0891b2); color: #ffffff; padding: 30px 20px; text-align: center; }
+    .hero h1 { margin: 0 0 8px 0; font-size: 1.55rem; }
+    .hero p { margin: 0 auto; max-width: 680px; font-size: 0.96rem; opacity: 0.95; }
+    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .lesson-card { background: #ffffff; border-radius: 16px; padding: 22px; margin-bottom: 20px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+    .lesson-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
+    .lesson-header h2 { margin: 0; font-size: 1.18rem; color: #115e59; }
+    .audio-btn { background: #0d9488; color: white; border: none; padding: 8px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .audio-btn.stop { background: #dc2626; }
+    .story-text { font-size: 0.98rem; line-height: 1.7; color: #334155; }
+    .lab-box { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 18px; margin-top: 14px; }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 0.86rem; font-weight: 700; color: #115e59; margin-bottom: 4px; }
+    .form-group input, .form-group select { width: 100%; padding: 9px 11px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.92rem; background: #ffffff; }
+    .gen-btn { width: 100%; padding: 11px; border: none; border-radius: 10px; background: #0891b2; color: white; font-weight: 700; font-size: 0.95rem; cursor: pointer; margin-top: 6px; }
+    .output-card { margin-top: 16px; background: #ffffff; border-left: 5px solid #0891b2; padding: 16px; border-radius: 10px; border: 1px solid #bae6fd; font-size: 0.92rem; line-height: 1.6; }
+    .nav-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 28px 0 40px; }
+    .nav-btn { padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.92rem; background: #1b4f72; color: #ffffff; }
+    .nav-btn.teal { background: #0891b2; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← পোর্টাল হোমপেজে ফিরুন</a>
+    <span>GNX13-CORE-103 • Module 03</span>
+  </div>
+
+  <div class="hero">
+    <h1>🔍📄 Module 03: স্বাধীন গবেষণা ও বিশ্বকে জানানো</h1>
+    <p>From Curiosity to Open Publishing | সাধারণ কৌতূহল থেকে আন্তর্জাতিক DOI-সহ প্রকাশনা</p>
+  </div>
+
+  <div class="container">
+    <!-- LESSON 1 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ১: গবেষণা মানে কোনো কঠিন শব্দ নয়, সৎ কৌতূহল!</h2>
+        <button class="audio-btn" onclick="speakText('text1', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text1" class="story-text">
+        গবেষণা করার জন্য বিশাল ডিগ্রি বা শীতাতপ নিয়ন্ত্রিত ঘরের প্রয়োজন নেই। তোমার গ্রামের পুকুরের জল কেন গরমকালে সবুজ হয়ে যায়, কিংবা বটগাছের নিচে কেন দুপুরবেলা বেশি ঠান্ডা লাগে—এই সৎ প্রশ্নগুলো খাতায় লিখে ৫ থেকে ৭ দিন পর্যবেক্ষণ করাই হলো আসল গবেষণার শুরু।
+      </div>
+    </div>
+
+    <!-- LESSON 2: INTERACTIVE RESEARCH PLANNER -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ২: নিজের গবেষণা পরিকল্পনা তৈরি করুন (Research Proposal Builder)</h2>
+        <button class="audio-btn" onclick="speakText('text2', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text2" class="story-text">
+        যেকোনো ভালো গবেষণাপত্রের ৪টি সহজ অংশ থাকে: ১. কেন খুঁজছি (Introduction), ২. কীভাবে মাপলাম (Method), ৩. কী পেলাম (Results), এবং ৪. কী বুঝলাম (Conclusion)। নিচের বক্সে তোমার কৌতূহলের বিষয়টি লিখে ক্লিক করলেই তোমার জন্য একটি পূর্ণাঙ্গ গবেষণার রূপরেখা তৈরি হয়ে যাবে!
+      </div>
+      <div class="lab-box">
+        <div class="form-group">
+          <label>আপনার নাম (Researcher Name):</label>
+          <input type="text" id="rName" value="Suman Das" />
+        </div>
+        <div class="form-group">
+          <label>আপনার গ্রাম বা শহর (Location):</label>
+          <input type="text" id="rLoc" value="Moyna, Purba Medinipur" />
+        </div>
+        <div class="form-group">
+          <label>আপনার পর্যবেক্ষণের বিষয় (Topic of Curiosity):</label>
+          <input type="text" id="rTopic" value="Local Pond Water Clarity & Morning Temperature" />
+        </div>
+        <div class="form-group">
+          <label>তথ্য সংগ্রহের পদ্ধতি (Method):</label>
+          <select id="rMethod">
+            <option value="7-Day Daily Measurement & Notebook Log">১. ৭ দিনের দৈনিক পরিমাপ ও খাতায় নোট রাখা</option>
+            <option value="Interviews with Local Artisans & Farmers">২. স্থানীয় কারিগর ও কৃষকদের সাক্ষাৎকার</option>
+            <option value="Python Data Plotting & Simulation">৩. পাইথন (Python) কোড ও গ্রাফ বিশ্লেষণ</option>
+          </select>
+        </div>
+        <button class="gen-btn" onclick="buildPlan()">✨ গবেষণা রূপরেখা তৈরি করুন (Generate Plan)</button>
+        <div id="planOutput" class="output-card"></div>
+      </div>
+    </div>
+
+    <!-- LESSON 3 -->
+    <div class="lesson-card">
+      <div class="lesson-header">
+        <h2>পাঠ ৩: ORCID ও Zenodo (CERN)-এ স্থায়ী স্বীকৃতি</h2>
+        <button class="audio-btn" onclick="speakText('text3', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="text3" class="story-text">
+        তোমার পর্যবেক্ষণের গল্প ও ছবিগুলো একটি PDF ফাইলে সাজিয়ে সম্পূর্ণ বিনামূল্যে Zenodo (CERN)-এ আপলোড করলে পৃথিবী তোমাকে একটি স্থায়ী DOI নম্বর দেবে। ফলে তোমার নাম ও কাজ চিরকালের জন্য বিশ্ববিজ্ঞানের আর্কাইভে সুরক্ষিত থাকবে।
+      </div>
+    </div>
+
+    <div class="nav-footer">
+      <a class="nav-btn" href="https://github.com" target="_blank">📄 Download Module 03 PDF</a>
+      <a class="nav-btn teal" href="index.html">← পোর্টালে ফিরে পরের মডিউল দেখুন</a>
+    </div>
+  </div>
+
+  <script>
+    function speakText(id, btn) {
+      if (!('speechSynthesis' in window)) {
+        alert('দুঃখিত, আপনার ব্রাউজারে অডিও ভয়েস সাপোর্ট নেই।');
+        return;
+      }
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+        return;
+      }
+      const text = document.getElementById(id).innerText;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'bn-IN';
+      utter.rate = 0.95;
+      btn.innerText = '⏹ থামুন';
+      btn.classList.add('stop');
+      utter.onend = () => {
+        btn.innerText = '🔊 বাংলায় শুনুন';
+        btn.classList.remove('stop');
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function buildPlan() {
+      const name = document.getElementById('rName').value || 'Learner';
+      const loc = document.getElementById('rLoc').value || 'Community Lab';
+      const topic = document.getElementById('rTopic').value || 'Nature Observation';
+      const method = document.getElementById('rMethod').value;
+
+      document.getElementById('planOutput').innerHTML =
+        `<strong>📋 আপনার খসড়া গবেষণা পত্রের কাঠামো (Draft Open Preprint Outline):</strong><br><br>` +
+        `• <strong>শিরোনাম (Title):</strong> An Open Citizen-Science Study on <em>${topic}</em> in ${loc}<br>` +
+        `• <strong>গবেষক (Author):</strong> ${name} (GNX-13 Open Researcher Track)<br>` +
+        `• <strong>১. ভূমিকা (Introduction):</strong> ${loc} অঞ্চলের প্রকৃতি ও দৈনন্দিন জীবনের এই বিষয়টি কেন গুরুত্বপূর্ণ, তার সহজ বর্ণনা।<br>` +
+        `• <strong>২. পদ্ধতি (Method):</strong> ${method}<br>` +
+        `• <strong>৩. ফলাফল ও প্রকাশনা (Results & Sharing):</strong> সংগৃহীত তথ্য ও ছবি PDF আকারে সাজিয়ে <strong>Zenodo (CERN)</strong>-এ CC BY 4.0 লাইসেন্সে প্রকাশ করা।`;
+    }
+
+    buildPlan();
+  </script>
+</body>
+</html>
