@@ -389,6 +389,23 @@
       link.href = pCanvas.toDataURL('image/png');
       link.click();
     }
+    document.getElementById('pLink').value = window.location.origin + '/GNX13-Portal/';
+    const cardBanners = [
+      { bg: 'linear-gradient(135deg,#0284c7,#38bdf8)', icon: '🧠📈', label: 'JOY-LEARNING CURVE LAB' },
+      { bg: 'linear-gradient(135deg,#0d9488,#2dd4bf)', icon: '🧬🌊', label: '2D BIOPHYSICS WAVE FIELD' },
+      { bg: 'linear-gradient(135deg,#1d4ed8,#60a5fa)', icon: '💻🎵', label: 'MODULE 01 • PYTHON & SOUND' },
+      { bg: 'linear-gradient(135deg,#d97706,#fbbf24)', icon: '🍋☀️', label: 'MODULE 02 • KITCHEN & SOLAR LAB' },
+      { bg: 'linear-gradient(135deg,#7c3aed,#a78bfa)', icon: '🔬📄', label: 'MODULE 03 • CITIZEN RESEARCH' },
+      { bg: 'linear-gradient(135deg,#059669,#34d399)', icon: '🎓🌍', label: 'MODULE 04 • OPEN PASSPORT' }
+    ];
+    document.querySelectorAll('.grid .card').forEach((card, i) => {
+      if (cardBanners[i]) {
+        const b = document.createElement('div');
+        b.style.cssText = `background:${cardBanners[i].bg};color:#fff;padding:16px 12px;border-radius:10px;margin-bottom:14px;text-align:center;font-weight:800;font-size:0.82rem;letter-spacing:0.6px;box-shadow:inset 0 -3px 0 rgba(0,0,0,0.12);`;
+        b.innerHTML = `<div style="font-size:1.75rem;margin-bottom:4px;">${cardBanners[i].icon}</div><div>${cardBanners[i].label}</div>`;
+        card.insertBefore(b, card.firstChild);
+      }
+    });
 
     drawPassport();
 
