@@ -76,13 +76,22 @@
           <h3>Fractal RDT 2D Biophysics Simulator</h3>
           <p>দামি মাইক্রোস্কোপ বা ল্যাব ছাড়াই কম্পিউটারের পর্দায় ফ্র্যাক্টাল কোষীয় ক্ষেত্র, অনুরণন (Resonance) এবং তরঙ্গের রঙিন গতিবিধি হাতে-কলমে পরীক্ষা করুন।</p>
           <a class="btn green" id="sim2Btn" href="#" target="_blank">Open Virtual Lab →</a>
-        </div>
-      </div>
+              </div>
     </div>
 
     <script>
       document.getElementById('sim1Btn').href = 'https://huggingface.co' + '/spaces/sayandeep-rdt/gnx13-learning-simulator';
       document.getElementById('sim2Btn').href = 'https://huggingface.co' + '/spaces/sayandeep-rdt/fractal-rdt-simulator';
+      window.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('a').forEach(link => {
+          if (link.innerText.includes('25742551') || link.innerText.includes('Whitepaper')) {
+            link.href = 'https://zenodo.org' + '/records/25742551';
+          }
+          if (link.innerText.includes('25751133') || link.innerText.includes('Modules PDF')) {
+            link.href = 'https://zenodo.org' + '/records/25751133';
+          }
+        });
+      });
     </script>
 
     <h2 class="section-title">2. Foundation Core Curriculum (৪টি ইন্টারেক্টিভ পাঠশালা মডিউল)</h2>
