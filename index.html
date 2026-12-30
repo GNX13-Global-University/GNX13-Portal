@@ -5,6 +5,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GNX-13 Open-Source Global University Portal</title>
+    <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1b4f72" />
+
   <style>
     * { box-sizing: border-box; }
     body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f8fafc; color: #1e293b; margin: 0; padding: 0; }
@@ -43,6 +46,11 @@
     .footer a { color: #fde047; text-decoration: none; }
   </style>
 </head>
+    <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
 <body>
 
    <div class="hero">
