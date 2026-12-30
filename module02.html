@@ -93,6 +93,91 @@
         আমাদের গ্রামের কুমোর কীভাবে মাটি পোড়ানোর তাপমাত্রা বোঝেন, তাঁতি কীভাবে প্রাকৃতিক রঙ তৈরি করেন, কিংবা কৃষক কীভাবে মেঘ ও বাতাস দেখে বৃষ্টির পূর্বাভাস দেন—এই প্রতিটি অভিজ্ঞতাই হলো জীবন্ত বিজ্ঞান। তোমার এলাকার একজন কারিগরের সাথে কথা বলে তার কৌশলটি খাতায় লিখে রাখো।
       </div>
     </div>
+    <!-- LESSON 4: INTERACTIVE SCIENCE RIDDLES QUIZ -->
+    <div class="lesson-card" style="border-top: 4px solid #ea580c;">
+      <div class="lesson-header">
+        <h2>পাঠ ৪: মজার ৫টি দৈনন্দিন বিজ্ঞান ধাঁধা (Interactive Riddles)</h2>
+        <button class="audio-btn" onclick="speakText('riddleIntro', this)">🔊 বাংলায় শুনুন</button>
+      </div>
+      <div id="riddleIntro" class="story-text">
+        চাংড়া, ময়না স্টাডি সার্কেল ও সব কৌতূহলী বন্ধুদের জন্য ৫টি মজার বিজ্ঞান ধাঁধা! নিচের প্রতিটি প্রশ্নের সঠিক উত্তরে ক্লিক করে যাচাই করো তোমার পর্যবেক্ষণ শক্তি:
+      </div>
+
+      <div id="riddleContainer" style="margin-top: 14px;"></div>
+    </div>
+
+    <style>
+      .r-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 14px; margin-bottom: 14px; }
+      .r-q { font-weight: 700; color: #78350f; margin-bottom: 10px; font-size: 0.96rem; line-height: 1.5; }
+      .r-opts { display: grid; grid-template-columns: 1fr; gap: 8px; }
+      .r-opt { text-align: left; padding: 9px 12px; border-radius: 8px; border: 1px solid #fcd34d; background: #ffffff; font-size: 0.9rem; font-weight: 600; color: #1e293b; cursor: pointer; }
+      .r-opt:hover { background: #fef3c7; }
+      .r-ans { margin-top: 10px; padding: 10px 12px; border-radius: 8px; font-size: 0.88rem; line-height: 1.55; display: none; }
+    </style>
+
+    <script>
+      const riddles = [
+        {
+          q: "১. সাদা জামায় হলুদের দাগে সাবান ঘষলে তা হঠাৎ লাল হয়ে যায় কেন?",
+          opts: ["সাবান একটি ক্ষার (Base), যা হলুদের সাথে বিক্রিয়া করে", "সাবানের ভেতর লাল রঙ লুকানো থাকে", "জলের তাপমাত্রা বেড়ে যায় বলে"],
+          ans: 0,
+          exp: "🎉 একদম ঠিক! হলুদে 'কারকিউমিন' নামের প্রাকৃতিক নির্দেশক থাকে, যা সাবানের মতো ক্ষারের (Base) সংস্পর্শে এলেই লাল হয়ে যায়!"
+        },
+        {
+          q: "২. ঠিক দুপুর ১২টার সময় আমাদের ছায়া সবচেয়ে ছোট হয়ে পায়ের নিচে লুকিয়ে পড়ে কেন?",
+          opts: ["দুপুরে সূর্যের আলো কমে যায় বলে", "সূর্য ঠিক মাথার ওপরে লম্বভাবে থাকে বলে", "বাতাসের গতি বেড়ে যায় বলে"],
+          ans: 1,
+          exp: "🎉 দারুণ! দুপুরে সূর্য ঠিক মাথার ওপরে চলে আসে বলে আলো সোজা নিচে পড়ে, তাই ছায়া সবচেয়ে ছোট হয়ে যায়।"
+        },
+        {
+          q: "৩. পুকুরে ঢিল ছুড়লে ঢেউ পাড়ে আসে, কিন্তু জলের ওপর ভাসমান শুকনো পাতা পাড়ে আসে না কেন?",
+          opts: ["পাতাটি জলের চেয়ে ভারী বলে", "ঢেউ শুধু শক্তি বয়ে নেয়, জলকে সামনে ঠেলে নেয় না", "পুকুরের জল নিচ থেকে পাতাকে টেনে রাখে"],
+          ans: 1,
+          exp: "🎉 চমৎকার! তরঙ্গ (Wave) শুধু শক্তি (Energy) বয়ে নিয়ে যায়, তাই ভাসমান পাতাটি একই জায়গায় ওপর-নিচ নাচতে থাকে।"
+        },
+        {
+          q: "৪. গ্রীষ্মের দুপুরে বড় বটগাছের নিচে দাঁড়ালে প্রাকৃতিক এসির (AC) মতো ঠান্ডা লাগে কেন?",
+          opts: ["গাছের পাতা প্রস্বেদন (Transpiration) প্রক্রিয়ায় জলীয় বাষ্প ছাড়ে", "গাছের ডাল বাতাস তৈরি করে", "মাটির নিচে বরফ থাকে"],
+          ans: 0,
+          exp: "🎉 সঠিক উত্তর! গাছের পাতা সূক্ষ্ম ছিদ্র দিয়ে জল বাষ্প আকারে ছাড়ার সময় আশেপাশের বাতাস থেকে তাপ শুষে নেয়, তাই ঠান্ডা লাগে।"
+        },
+        {
+          q: "৫. মহাকাশ থেকে আকাশ কালো দেখালেও পৃথিবী থেকে দিনের আকাশ নীল দেখায় কেন?",
+          opts: ["সমুদ্রের নীল জলের ছায়া আকাশে পড়ে", "বায়ুমণ্ডলের কণাগুলো সূর্যের নীল আলোকে চারদিকে ছড়িয়ে দেয়", "আকাশে নীল রঙের গ্যাস আছে"],
+          ans: 1,
+          exp: "🎉 একদম নির্ভুল! সূর্যের সাদা আলোর ভেতর থাকা নীল আলো বায়ুমণ্ডলের অণুগুলোতে সবচেয়ে বেশি বিচ্ছুরিত (Scattering) হয়, তাই আকাশ নীল দেখায়।"
+        }
+      ];
+
+      const rContainer = document.getElementById('riddleContainer');
+      riddles.forEach((item, idx) => {
+        const box = document.createElement('div');
+        box.className = 'r-box';
+        let btnsHtml = '';
+        item.opts.forEach((optText, oIdx) => {
+          btnsHtml += `<button class="r-opt" onclick="checkRiddle(${idx}, ${oIdx})">${optText}</button>`;
+        });
+        box.innerHTML = `<div class="r-q">${item.q}</div><div class="r-opts">${btnsHtml}</div><div id="rAns${idx}" class="r-ans"></div>`;
+        rContainer.appendChild(box);
+      });
+
+      function checkRiddle(qIdx, chosenIdx) {
+        const item = riddles[qIdx];
+        const ansDiv = document.getElementById('rAns' + qIdx);
+        ansDiv.style.display = 'block';
+        if (chosenIdx === item.ans) {
+          ansDiv.style.background = '#dcfce7';
+          ansDiv.style.color = '#14532d';
+          ansDiv.style.border = '1px solid #86efac';
+          ansDiv.innerHTML = item.exp;
+        } else {
+          ansDiv.style.background = '#fee2e2';
+          ansDiv.style.color = '#7f1d1d';
+          ansDiv.style.border = '1px solid #fca5a5';
+          ansDiv.innerHTML = '💡 দারুণ চেষ্টা! আরেকবার ভেবে অন্য অপশনটিতে ক্লিক করে দেখো তো!';
+        }
+      }
+    </script>
 
     <div class="nav-footer">
       <a class="nav-btn" href="https://github.com" target="_blank">📄 Download Module 02 PDF</a>
