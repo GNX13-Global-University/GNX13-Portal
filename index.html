@@ -250,7 +250,7 @@
       pCtx.font = '15px sans-serif';
       pCtx.fillText(mod + '  •  ' + proof, 45, 348);
 
-      pCtx.beginPath();
+            pCtx.beginPath();
       pCtx.arc(645, 215, 56, 0, Math.PI * 2);
       pCtx.fillStyle = '#ecfdf5';
       pCtx.fill();
@@ -274,11 +274,13 @@
       pCtx.stroke();
 
       pCtx.fillStyle = '#475569';
-      pCtx.font = '12px sans-serif';
-      pCtx.fillText('Issued Date: ' + dateStr + '  |  Framework DOI: 10.5281/zenodo.25742551', 45, 396);
+      pCtx.font = '11px sans-serif';
+      pCtx.fillText('Issued: ' + dateStr + ' | DOI: 10.5281/zenodo.25742551', 45, 396);
       pCtx.fillStyle = '#1b4f72';
-      pCtx.font = 'bold 12px sans-serif';
-      pCtx.fillText('Architect: Sayandeep Das (ORCID: 0009-0008-7242-1310)', 415, 396);
+      pCtx.font = 'bold 11px sans-serif';
+      pCtx.textAlign = 'right';
+      pCtx.fillText('Architect: Sayandeep Das (ORCID: 0009-0008-7242-1310)', 715, 396);
+      pCtx.textAlign = 'left';
     }
 
     function downloadPassport() {
