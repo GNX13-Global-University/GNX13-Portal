@@ -311,6 +311,53 @@
       link.href = pCanvas.toDataURL('image/png');
       link.click();
     }
+      <script>
+    (function() {
+      const c = document.createElement('canvas');
+      c.width = 512; c.height = 512;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#1b4f72';
+      ctx.fillRect(0, 0, 512, 512);
+      ctx.beginPath();
+      ctx.arc(256, 210, 105, 0, Math.PI * 2);
+      ctx.fillStyle = '#0d9488';
+      ctx.fill();
+      ctx.fillStyle = '#ffffff';
+      ctx.font = 'bold 80px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('GNX', 256, 238);
+      ctx.fillStyle = '#fde047';
+      ctx.font = 'bold 72px sans-serif';
+      ctx.fillText('13', 256, 395);
+
+      const pngUrl = c.toDataURL('image/png');
+      const manifestData = {
+        name: "GNX-13 Open-Source Global University",
+        short_name: "GNX-13 Uni",
+        description: "Zero-Cost, Joy-Driven Multilingual Open University",
+        start_url: window.location.href,
+        scope: window.location.href,
+        display: "standalone",
+        background_color: "#f4f7f9",
+        theme_color: "#1b4f72",
+        icons: [{ src: pngUrl, sizes: "512x512", type: "image/png", purpose: "any" }]
+      };
+      const blob = new Blob([JSON.stringify(manifestData)], {type: 'application/json'});
+      const manifestLink = document.querySelector('link[rel="manifest"]');
+      if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
+    })();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+    
 
     drawPassport();
   </script>
