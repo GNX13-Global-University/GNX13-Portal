@@ -7,147 +7,47 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#1b4f72" />
   <style>
-    :root {
-      --primary: #1b4f72;
-      --accent: #0d9488;
-      --warm: #ea580c;
-      --bg: #f4f7f9;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #475569;
-    }
+    :root { --primary: #1b4f72; --accent: #0d9488; --warm: #ea580c; --bg: #f4f7f9; --card: #ffffff; --text: #1e293b; --muted: #475569; }
     * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #1b4f72 55%, #0d9488 100%);
-      color: #fff;
-      padding: 36px 20px 32px;
-      text-align: center;
-    }
-    header h1 { margin: 0 0 8px; font-size: 1.85rem; letter-spacing: 0.3px; }
+    header { background: linear-gradient(135deg, #0f172a 0%, #1b4f72 55%, #0d9488 100%); color: #fff; padding: 36px 20px 32px; text-align: center; }
+    header h1 { margin: 0 0 8px; font-size: 1.85rem; }
     header p { margin: 0 auto 14px; max-width: 720px; font-size: 0.98rem; opacity: 0.94; }
     .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
-    .badge {
-      background: rgba(255,255,255,0.14);
-      border: 1px solid rgba(255,255,255,0.28);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      color: #fff;
-      text-decoration: none;
-    }
-    .badge:hover { background: rgba(255,255,255,0.26); }
+    .badge { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28); padding: 5px 13px; border-radius: 999px; font-size: 0.78rem; color: #fff; text-decoration: none; }
     .container { max-width: 1020px; margin: 24px auto; padding: 0 16px 40px; }
-    .section-title {
-      font-size: 1.25rem;
-      color: var(--primary);
-      border-left: 4px solid var(--accent);
-      padding-left: 10px;
-      margin: 28px 0 14px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--card);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
-      border: 1px solid #e2e8f0;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
+    .section-title { font-size: 1.25rem; color: var(--primary); border-left: 4px solid var(--accent); padding-left: 10px; margin: 28px 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border-radius: 14px; padding: 20px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06); border: 1px solid #e2e8f0; display: flex; flex-direction: column; justify-content: space-between; }
     .card h3 { margin: 0 0 6px; font-size: 1.06rem; color: #0f172a; }
-    .card .tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
+    .card .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
     .card p { margin: 0 0 14px; font-size: 0.9rem; color: var(--muted); }
-    .btn {
-      display: inline-block;
-      text-align: center;
-      background: var(--primary);
-      color: #fff;
-      text-decoration: none;
-      padding: 10px 14px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.88rem;
-      border: none;
-      cursor: pointer;
-    }
-    .btn:hover { background: #153e5c; }
+    .btn { display: inline-block; text-align: center; background: var(--primary); color: #fff; text-decoration: none; padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.88rem; border: none; cursor: pointer; }
     .btn.green { background: var(--accent); }
-    .btn.green:hover { background: #0f766e; }
     .btn.orange { background: var(--warm); }
-    .btn.orange:hover { background: #c2410c; }
-    .passport-wrap {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
-      border: 1px solid #cbd5e1;
-      margin-top: 12px;
-    }
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
+    .passport-wrap { background: #ffffff; border-radius: 16px; padding: 24px; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08); border: 1px solid #cbd5e1; margin-top: 12px; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
     label { display: block; font-size: 0.82rem; font-weight: 700; color: #334155; margin-bottom: 5px; }
-    input, select {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      font-size: 0.94rem;
-      background: #f8fafc;
-    }
+    input, select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.94rem; background: #f8fafc; }
     .canvas-box { text-align: center; overflow-x: auto; margin-top: 16px; }
     canvas { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
-    .pledge-box {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-radius: 14px;
-      padding: 18px 20px;
-      margin-top: 22px;
-      font-size: 0.92rem;
-      color: #78350f;
-    }
-    footer {
-      text-align: center;
-      padding: 24px 16px;
-      background: #0f172a;
-      color: #cbd5e1;
-      font-size: 0.84rem;
-      margin-top: 36px;
-    }
+    .pledge-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 14px; padding: 18px 20px; margin-top: 22px; font-size: 0.92rem; color: #78350f; }
+    footer { text-align: center; padding: 24px 16px; background: #0f172a; color: #cbd5e1; font-size: 0.84rem; margin-top: 36px; }
     footer a { color: #38bdf8; text-decoration: none; }
   </style>
 </head>
 <body>
-
   <header>
     <h1>🌍 GNX-13 Open-Source Global University</h1>
     <p>কোনো টিউশন ফি নেই • কোনো পরীক্ষার ভয় নেই • নিজের মাতৃভাষায় ও আনন্দে বিজ্ঞান, কোডিং এবং স্বাধীন গবেষণার মুক্ত বিশ্ব-বিশ্ববিদ্যালয়</p>
     <div class="badges">
-      <a class="badge" href="https://orcid.org" target="_blank">Architect: Sayandeep Das</a>
-      <a class="badge" id="badgeWhitepaper" href="https://zenodo.org" target="_blank">Framework DOI: 10.5281/zenodo.25742551</a>
-      <a class="badge" id="badgeModules" href="https://zenodo.org" target="_blank">Curriculum DOI: 10.5281/zenodo.25751133</a>
+      <a class="badge" id="badgeOrcid" href="#" target="_blank">Architect: Sayandeep Das</a>
+      <a class="badge" id="badgeWhitepaper" href="#" target="_blank">Framework DOI: 10.5281/zenodo.25742551</a>
+      <a class="badge" id="badgeModules" href="#" target="_blank">Curriculum DOI: 10.5281/zenodo.25751133</a>
     </div>
   </header>
 
   <div class="container">
-
-    <!-- SECTION 1: LIVE INTERACTIVE VIRTUAL LABS -->
     <h2 class="section-title">1. Live Interactive Virtual Labs (জীবন্ত ডিজিটাল ল্যাবরেটরি)</h2>
     <div class="grid">
       <div class="card">
@@ -168,7 +68,6 @@
       </div>
     </div>
 
-    <!-- SECTION 2: 4 INTERACTIVE MODULES -->
     <h2 class="section-title">2. Foundation Core Curriculum (৪টি ইন্টারেক্টিভ পাঠশালা মডিউল)</h2>
     <div class="grid">
       <div class="card">
@@ -205,8 +104,7 @@
       </div>
     </div>
 
-    <!-- SECTION 3: FULL-WIDTH OPEN SKILLS PASSPORT GENERATOR -->
-    <h2 class="section-title">3. Open Skills Passport Generator (মার্কশিটের বিকল্প ডিজিটাল কার্ড)</h2>
+    <h2 id="passport" class="section-title">3. Open Skills Passport Generator (মার্কশিটের বিকল্প ডিজিটাল কার্ড)</h2>
     <div class="passport-wrap">
       <p style="margin-top: 0; font-size: 0.92rem; color: #475569;">
         কোনো মুখস্থ পরীক্ষা নয়—আপনার শেখা মডিউল ও নিজের তৈরি কাজের তথ্য দিয়ে নিচে নিজের অফিশিয়াল <strong>GNX-13 Open Skills Passport</strong> কার্ড তৈরি করে ডাউনলোড করুন:
@@ -234,7 +132,7 @@
         </div>
         <div>
           <label>নিজের প্রজেক্ট / প্রমাণ লিংক (Project / DOI):</label>
-          <input type="text" id="pLink" value="https://github.io" oninput="drawPassport()" />
+          <input type="text" id="pLink" value="" oninput="drawPassport()" />
         </div>
       </div>
 
@@ -247,149 +145,47 @@
       </div>
     </div>
 
-    <!-- EACH ONE TEACH ONE PLEDGE -->
     <div class="pledge-box">
       <strong>🌱 ৪. 'Each One, Teach One' — জ্ঞান ছড়িয়ে দেওয়ার অঙ্গীকার:</strong>
       GNX-13 ওপেন ইউনিভার্সিটির প্রতিটি শিক্ষার্থী পাসপোর্ট অর্জনের পর নিজের গ্রাম বা শহরের অন্তত <strong>১ জন নতুন বন্ধুকে</strong> মাতৃভাষায় আনন্দের সাথে বিজ্ঞান ও কোডিং শেখানোর অঙ্গীকার করেন। কোনো ফান্ডিং বা দেয়াল ছাড়াই এভাবেই আমাদের উন্মুক্ত বিশ্ববিদ্যালয় ছড়িয়ে পড়ছে বিশ্বজুড়ে।
     </div>
 
-    <!-- SECTION 4: PILOT OPEN CIRCLE PDF GUIDES -->
     <h2 class="section-title">4. Local Study Circle — পরিচালনা গাইড ও আড্ডা লগবুক (PDF)</h2>
-    <div class="card" style="border-top: 4px solid #ea580c; margin-top: 12px;">
-      <div class="tag" style="color: #ea580c;">Community Handbook • Zero-Cost Study Circle</div>
-      <h3>🌻 GNX-13 Pilot Open Circle — আড্ডা পরিচালনা গাইড ও লগবুক</h3>
-      <p>
-        যেকোনো গ্রাম বা শহরে সপ্তাহে ১ ঘণ্টা করে ৪ সপ্তাহের ঘরোয়া আনন্দ-শিক্ষা আড্ডা চালানোর সম্পূর্ণ রূপরেখা, ৫টি দৈনন্দিন বিজ্ঞান ধাঁধা এবং প্রিন্টযোগ্য সদস্য লগবুক (বাংলা ও ইংরেজি সংস্করণ):
-      </p>
+    <div class="card" style="padding: 22px; margin-top: 12px; border-top: 4px solid #ea580c;">
+      <div>
+        <div class="tag" style="color: #ea580c;">Community Handbook • Zero-Cost Study Circle</div>
+        <h3>🌻 GNX-13 Pilot Open Circle — আড্ডা পরিচালনা গাইড ও লগবুক</h3>
+        <p>যেকোনো গ্রাম বা শহরে সপ্তাহে ১ ঘণ্টা করে ৪ সপ্তাহের ঘরোয়া আনন্দ-শিক্ষা আড্ডা চালানোর সম্পূর্ণ রূপরেখা, ৫টি দৈনন্দিন বিজ্ঞান ধাঁধা এবং প্রিন্টযোগ্য সদস্য লগবুক (বাংলা ও ইংরেজি সংস্করণ):</p>
+      </div>
       <div style="display: flex; flex-wrap: wrap; gap: 12px;">
         <a class="btn orange" href="GNX13_Pilot_Open_Circle_Guide_and_Logbook_Bengali.pdf" target="_blank">📄 বাংলা গাইড ও লগবুক ডাউনলোড (Bengali PDF)</a>
         <a class="btn green" href="GNX13_Pilot_Open_Circle_Guide_and_Logbook_English.pdf" target="_blank">📄 English Guide & Logbook (English PDF)</a>
       </div>
     </div>
-
   </div>
 
   <footer>
-    <p style="margin: 0 0 6px;"><strong>GNX-13 Open-Source Global University</strong> | Architected by Sayandeep Das (Moyna, Purba Medinipur, West Bengal, India)</p>
-    <p style="margin: 0;">
-      Openly licensed under CC BY 4.0 & MIT License |
-      <a id="footWhitepaper" href="https://zenodo.org" target="_blank">Whitepaper (Zenodo)</a> •
-      <a id="footModules" href="https://zenodo.org" target="_blank">All Modules PDF (Zenodo)</a>
-    </p>
+    <strong>GNX-13 Open-Source Global University</strong> | Architected by Sayandeep Das (Moyna, Purba Medinipur, West Bengal, India)<br />
+    Openly licensed under CC BY 4.0 &amp; MIT License |
+    <a id="footWhitepaper" href="#" target="_blank">Whitepaper (Zenodo)</a> &bull;
+    <a id="footModules" href="#" target="_blank">All Modules PDF (Zenodo)</a>
   </footer>
 
   <script>
     const hfBase = 'https://huggingface.co' + '/spaces/sayandeep-rdt/';
     const zenBase = 'https://zenodo.org' + '/records/';
+    const orcidUrl = 'https://orcid.org' + '/0009-0008-7242-1310';
+    const portalUrl = window.location.origin + '/GNX13-Portal/';
+
+    document.getElementById('badgeOrcid').href = orcidUrl;
     document.getElementById('sim1Btn').href = hfBase + 'gnx13-learning-simulator';
     document.getElementById('sim2Btn').href = hfBase + 'fractal-rdt-simulator';
     document.getElementById('badgeWhitepaper').href = zenBase + '25742551';
     document.getElementById('badgeModules').href = zenBase + '25751133';
     document.getElementById('footWhitepaper').href = zenBase + '25742551';
     document.getElementById('footModules').href = zenBase + '25751133';
+    document.getElementById('pLink').value = portalUrl;
 
-    const pCanvas = document.getElementById('passportCanvas');
-    const pCtx = pCanvas.getContext('2d');
-
-    function drawPassport() {
-      const name = document.getElementById('pName').value || 'GNX-Y';
-      const loc = document.getElementById('pLoc').value || 'Moyna, Purba Medinipur';
-      const track = document.getElementById('pTrack').value;
-      const mods = document.getElementById('pMods').value || 'Modules 01–04';
-      const link = document.getElementById('pLink').value || 'GNX-13 Open Portfolio';
-      const today = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
-
-      pCtx.fillStyle = '#ffffff';
-      pCtx.fillRect(0, 0, 760, 420);
-
-      pCtx.strokeStyle = '#1b4f72';
-      pCtx.lineWidth = 6;
-      pCtx.strokeRect(12, 12, 736, 396);
-
-      pCtx.strokeStyle = '#0d9488';
-      pCtx.lineWidth = 2;
-      pCtx.strokeRect(22, 22, 716, 376);
-
-      const grad = pCtx.createLinearGradient(22, 22, 738, 102);
-      grad.addColorStop(0, '#0f172a');
-      grad.addColorStop(0.55, '#1b4f72');
-      grad.addColorStop(1, '#0d9488');
-      pCtx.fillStyle = grad;
-      pCtx.fillRect(22, 22, 716, 82);
-
-      pCtx.fillStyle = '#ffffff';
-      pCtx.font = 'bold 21px sans-serif';
-      pCtx.fillText('GNX-13 OPEN-SOURCE GLOBAL UNIVERSITY', 45, 58);
-
-      pCtx.fillStyle = '#fde047';
-      pCtx.font = 'bold 13px sans-serif';
-      pCtx.fillText('VERIFIED OPEN SKILLS PASSPORT • JOY-DRIVEN & ZERO-EXAM MASTERY', 45, 84);
-
-      pCtx.fillStyle = '#64748b';
-      pCtx.font = 'bold 12px sans-serif';
-      pCtx.fillText('AWARDED TO (LEARNER):', 45, 138);
-
-      pCtx.fillStyle = '#0f172a';
-      pCtx.font = 'bold 28px sans-serif';
-      pCtx.fillText(name, 45, 170);
-
-      pCtx.fillStyle = '#334155';
-      pCtx.font = '14px sans-serif';
-      pCtx.fillText('Location: ' + loc, 45, 198);
-
-      pCtx.fillStyle = '#0d9488';
-      pCtx.font = 'bold 15px sans-serif';
-      pCtx.fillText('Pathway: ' + track, 45, 232);
-
-      pCtx.fillStyle = '#1e293b';
-      pCtx.font = '14px sans-serif';
-      pCtx.fillText('Completed Mastery: ' + mods, 45, 264);
-
-      pCtx.fillStyle = '#475569';
-      pCtx.font = '13px sans-serif';
-      pCtx.fillText('Verified Output: ' + link.substring(0, 62), 45, 294);
-
-      pCtx.beginPath();
-      pCtx.arc(645, 215, 56, 0, Math.PI * 2);
-      pCtx.fillStyle = '#ecfdf5';
-      pCtx.fill();
-      pCtx.lineWidth = 3;
-      pCtx.strokeStyle = '#0d9488';
-      pCtx.stroke();
-
-      pCtx.fillStyle = '#0f766e';
-      pCtx.font = 'bold 13px sans-serif';
-      pCtx.textAlign = 'center';
-      pCtx.fillText('ZERO EXAM', 645, 205);
-      pCtx.fillText('100% OPEN', 645, 223);
-      pCtx.fillText('VERIFIED', 645, 241);
-      pCtx.textAlign = 'left';
-
-      pCtx.strokeStyle = '#cbd5e1';
-      pCtx.lineWidth = 1;
-      pCtx.beginPath();
-      pCtx.moveTo(45, 368);
-      pCtx.lineTo(715, 368);
-      pCtx.stroke();
-
-      pCtx.fillStyle = '#475569';
-      pCtx.font = '11px sans-serif';
-      pCtx.fillText('Issued: ' + today + ' | DOI: 10.5281/zenodo.25742551', 45, 390);
-      pCtx.fillStyle = '#1b4f72';
-      pCtx.font = 'bold 11px sans-serif';
-      pCtx.textAlign = 'right';
-      pCtx.fillText('Architect: Sayandeep Das (ORCID: 0009-0008-7242-1310)', 715, 390);
-      pCtx.textAlign = 'left';
-    }
-
-    function downloadPassport() {
-      const link = document.createElement('a');
-      const rawName = (document.getElementById('pName').value || 'GNX-Y').replace(/[^a-zA-Z0-9_-]/g, '_');
-      link.download = 'GNX13_Open_Skills_Passport_' + rawName + '.png';
-      link.href = pCanvas.toDataURL('image/png');
-      link.click();
-    }
-    document.getElementById('pLink').value = window.location.origin + '/GNX13-Portal/';
     const cardBanners = [
       { bg: 'linear-gradient(135deg,#0284c7,#38bdf8)', icon: '🧠📈', label: 'JOY-LEARNING CURVE LAB' },
       { bg: 'linear-gradient(135deg,#0d9488,#2dd4bf)', icon: '🧬🌊', label: '2D BIOPHYSICS WAVE FIELD' },
@@ -401,19 +197,74 @@
     document.querySelectorAll('.grid .card').forEach((card, i) => {
       if (cardBanners[i]) {
         const b = document.createElement('div');
-        b.style.cssText = `background:${cardBanners[i].bg};color:#fff;padding:16px 12px;border-radius:10px;margin-bottom:14px;text-align:center;font-weight:800;font-size:0.82rem;letter-spacing:0.6px;box-shadow:inset 0 -3px 0 rgba(0,0,0,0.12);`;
+        b.style.cssText = `background:${cardBanners[i].bg};color:#fff;padding:16px 12px;border-radius:10px;margin-bottom:14px;text-align:center;font-weight:800;font-size:0.82rem;letter-spacing:0.6px;`;
         b.innerHTML = `<div style="font-size:1.75rem;margin-bottom:4px;">${cardBanners[i].icon}</div><div>${cardBanners[i].label}</div>`;
         card.insertBefore(b, card.firstChild);
       }
     });
 
+    const pCanvas = document.getElementById('passportCanvas');
+    const pCtx = pCanvas.getContext('2d');
+
+    function drawPassport() {
+      const name = document.getElementById('pName').value || 'GNX-Y';
+      const loc = document.getElementById('pLoc').value || 'Moyna, Purba Medinipur';
+      const track = document.getElementById('pTrack').value;
+      const mods = document.getElementById('pMods').value || 'Modules 01–04';
+      const link = document.getElementById('pLink').value || portalUrl;
+      const today = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+
+      pCtx.fillStyle = '#ffffff'; pCtx.fillRect(0, 0, 760, 420);
+      pCtx.strokeStyle = '#1b4f72'; pCtx.lineWidth = 6; pCtx.strokeRect(12, 12, 736, 396);
+      pCtx.strokeStyle = '#0d9488'; pCtx.lineWidth = 2; pCtx.strokeRect(22, 22, 716, 376);
+
+      const grad = pCtx.createLinearGradient(22, 22, 738, 102);
+      grad.addColorStop(0, '#0f172a'); grad.addColorStop(0.55, '#1b4f72'); grad.addColorStop(1, '#0d9488');
+      pCtx.fillStyle = grad; pCtx.fillRect(22, 22, 716, 82);
+
+      pCtx.fillStyle = '#ffffff'; pCtx.font = 'bold 21px sans-serif';
+      pCtx.fillText('GNX-13 OPEN-SOURCE GLOBAL UNIVERSITY', 45, 58);
+      pCtx.fillStyle = '#fde047'; pCtx.font = 'bold 13px sans-serif';
+      pCtx.fillText('VERIFIED OPEN SKILLS PASSPORT • JOY-DRIVEN & ZERO-EXAM MASTERY', 45, 84);
+
+      pCtx.fillStyle = '#64748b'; pCtx.font = 'bold 12px sans-serif'; pCtx.fillText('AWARDED TO (LEARNER):', 45, 138);
+      pCtx.fillStyle = '#0f172a'; pCtx.font = 'bold 28px sans-serif'; pCtx.fillText(name, 45, 170);
+      pCtx.fillStyle = '#334155'; pCtx.font = '14px sans-serif'; pCtx.fillText('Location: ' + loc, 45, 198);
+      pCtx.fillStyle = '#0d9488'; pCtx.font = 'bold 15px sans-serif'; pCtx.fillText('Pathway: ' + track, 45, 232);
+      pCtx.fillStyle = '#1e293b'; pCtx.font = '14px sans-serif'; pCtx.fillText('Completed Mastery: ' + mods, 45, 264);
+      pCtx.fillStyle = '#475569'; pCtx.font = '13px sans-serif'; pCtx.fillText('Verified Output: ' + link.substring(0, 62), 45, 294);
+
+      pCtx.beginPath(); pCtx.arc(645, 215, 56, 0, Math.PI * 2);
+      pCtx.fillStyle = '#ecfdf5'; pCtx.fill(); pCtx.lineWidth = 3; pCtx.strokeStyle = '#0d9488'; pCtx.stroke();
+      pCtx.fillStyle = '#0f766e'; pCtx.font = 'bold 13px sans-serif'; pCtx.textAlign = 'center';
+      pCtx.fillText('ZERO EXAM', 645, 205); pCtx.fillText('100% OPEN', 645, 223); pCtx.fillText('VERIFIED', 645, 241);
+      pCtx.textAlign = 'left';
+
+      pCtx.strokeStyle = '#cbd5e1'; pCtx.lineWidth = 1;
+      pCtx.beginPath(); pCtx.moveTo(45, 368); pCtx.lineTo(715, 368); pCtx.stroke();
+
+      pCtx.fillStyle = '#475569'; pCtx.font = '11px sans-serif';
+      pCtx.fillText('Issued: ' + today + ' | DOI: 10.5281/zenodo.25742551', 45, 390);
+      pCtx.fillStyle = '#1b4f72'; pCtx.font = 'bold 11px sans-serif'; pCtx.textAlign = 'right';
+      pCtx.fillText('Architect: Sayandeep Das (ORCID: 0009-0008-7242-1310)', 715, 390);
+      pCtx.textAlign = 'left';
+    }
+
+    function downloadPassport() {
+      const link = document.createElement('a');
+      const rawName = (document.getElementById('pName').value || 'GNX-Y').replace(/[^a-zA-Z0-9_-]/g, '_');
+      link.download = 'GNX13_Open_Skills_Passport_' + rawName + '.png';
+      link.href = pCanvas.toDataURL('image/png');
+      link.click();
+    }
+
     drawPassport();
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js');
+      navigator.serviceWorker.getRegistrations().then(regs => {
+        for (let r of regs) r.unregister();
+      });
     }
   </script>
 </body>
 </html>
-
- 
